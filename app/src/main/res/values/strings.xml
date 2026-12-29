@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Software Rider</string>
+    <string name="site_url">https://softwarerider.com</string>
+    <string name="site_domain">softwarerider.com</string>
+    <string name="splash_tagline">Tech Tools • Guides • Digital Growth</string>
+    <string name="splash_loading">Loading mobile experience…</string>
+
+    <string name="nav_back">Back</string>
+    <string name="nav_forward">Forward</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_reload">Reload</string>
+    <string name="nav_stop">Stop</string>
+
+    <string name="action_share">Share page</string>
+    <string name="action_bookmark_add">Save bookmark</string>
+    <string name="action_bookmark_remove">Remove bookmark</string>
+    <string name="action_more_options">More options</string>
+    <string name="action_open_browser">Open in browser</string>
+    <string name="action_copy_link">Copy link</string>
+    <string name="action_desktop_view">Desktop view</string>
+    <string name="action_mobile_view">Mobile view</string>
+    <string name="action_clear_cache">Clear cache &amp; reload</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_view_saved">View saved pages</string>
+    <string name="action_delete_bookmark">Delete bookmark</string>
+    <string name="action_close">Close</string>
+
+    <string name="cd_secure_connection">Secure HTTPS connection</string>
+    <string name="cd_insecure_connection">Unsecured connection</string>
+    <string name="cd_brand_logo">Software Rider logo</string>
+    <string name="cd_offline_illustration">No connection illustration</string>
+
+    <string name="msg_link_copied">Link copied to clipboard</string>
+    <string name="msg_bookmark_saved">Saved to bookmarks</string>
+    <string name="msg_bookmark_removed">Removed from bookmarks</string>
+    <string name="msg_cache_cleared">Cache cleared and reloading</string>
+    <string name="msg_no_app_for_link">No app available to open this link</string>
+    <string name="msg_downloading_in_browser">Opening download in browser</string>
+    <string name="msg_back_online">Back online — reloading…</string>
+    <string name="msg_pull_to_refresh">Release to refresh</string>
+    <string name="msg_ssl_blocked">Blocked an untrusted SSL certificate for your safety.</string>
+    <string name="msg_switched_desktop">Switched to desktop view</string>
+    <string name="msg_switched_mobile">Switched to mobile view</string>
+
+    <string name="offline_title">You\'re offline</string>
+    <string name="offline_body">We couldn\'t reach softwarerider.com. Check your mobile data or Wi-Fi connection and try again.</string>
+    <string name="error_title">Couldn\'t load page</string>
+    <string name="error_body">Something interrupted the connection to softwarerider.com. Tap below to reload.</string>
+    <string name="error_code_format">Status: %1$s</string>
+
+    <string name="saved_sheet_title">Saved Pages</string>
+    <string name="saved_empty_title">No saved pages yet</string>
+    <string name="saved_empty_body">Tap the bookmark icon in the top bar while browsing softwarerider.com to save AI tools, tutorials, and guides here.</string>
+    <string name="saved_clear_all">Clear all</string>
+</resources>
